@@ -27,4 +27,4 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Strasbourg |	OK |
 | Toulon |	OK |
 | Toulouse |	OK |
-| Tours| |
+| Tours| https://madada.fr/body/tours_metropole_val_de_loire |
