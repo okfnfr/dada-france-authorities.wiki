@@ -19,11 +19,11 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Montpellier |	OK|
 | Nancy |	OK |
 | Nantes |	OK |
-| Nice	| |
+| Métropole Nice Côte d’Azur| Demande d'ajout effectuée|
 | Orléans | OK	|
 | Rennes |	OK |
-| Rouen	|
-| Saint-Étienne|
+| Rouen	| Demande d'ajout effectuée |
+| Saint-Étienne| |
 | Strasbourg |	OK |
 | Toulon |	OK |
 | Toulouse |	OK |
