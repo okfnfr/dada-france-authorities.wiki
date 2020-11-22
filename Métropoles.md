@@ -12,7 +12,7 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Clermont Auvergne Métropole || **Demande d'ajout effectuée**|
 | Dijon || Disponible - Ajouter lien|
 | Grenoble || Disponible - Ajouter lien|
-| le Grand Paris |||
+| Le Grand Paris |||
 | Lille || Disponible - Ajouter lien|
 | Lyon || Disponible - Ajouter lien |
 | Metz	|| **Demande d'ajout effectuée** |
