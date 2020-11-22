@@ -5,7 +5,7 @@ Type : établissement public de coopération intercommunale (EPCI) à fiscalité
 Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%A9_fran%C3%A7aise)#Comp%C3%A9tences
 
 | Métropole| Lien madada | Commentaire |
-|--|--| 
+|--|--|--| 
 | Aix-Marseille || Disponible - Ajouter lien |
 | Bordeaux || Disponible - Ajouter lien|
 | Brest || Disponible - Ajouter lien|
