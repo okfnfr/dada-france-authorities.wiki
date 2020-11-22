@@ -9,7 +9,7 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Aix-Marseille |OK |
 | Bordeaux | OK|
 | Brest |	OK|
-| Clermont-Ferrand | |
+| Clermon Auvergne Métropole | Demande d'ajout effectuée|
 | Dijon |	OK|
 | Grenoble |	OK|
 | le Grand Paris |
