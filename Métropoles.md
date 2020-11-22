@@ -1,5 +1,7 @@
 Lien wikipédia : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%A9_fran%C3%A7aise)
+
 Type : établissement public de coopération intercommunale (EPCI) à fiscalité propre 
+
 Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%A9_fran%C3%A7aise)#Comp%C3%A9tences
 
 | Métropole| Lien madada |
