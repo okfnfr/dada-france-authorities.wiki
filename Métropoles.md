@@ -9,17 +9,17 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Aix-Marseille || Disponible - Ajouter lien |
 | Bordeaux || Disponible - Ajouter lien|
 | Brest || Disponible - Ajouter lien|
-| Clermon Auvergne Métropole | Demande d'ajout effectuée|
+| Clermon Auvergne Métropole || **Demande d'ajout effectuée**|
 | Dijon || Disponible - Ajouter lien|
 | Grenoble || Disponible - Ajouter lien|
-| le Grand Paris |
+| le Grand Paris |||
 | Lille || Disponible - Ajouter lien|
 | Lyon || Disponible - Ajouter lien |
-| Metz	|| Demande d'ajout effectuée |
+| Metz	|| **Demande d'ajout effectuée** |
 | Montpellier || Disponible - Ajouter lien |
 | Nancy || Disponible - Ajouter lien |
 | Nantes || Disponible - Ajouter lien |
-| Métropole Nice Côte d’Azur| Demande d'ajout effectuée|
+| Métropole Nice Côte d’Azur|| **Demande d'ajout effectuée**|
 | Orléans || Disponible - Ajouter lien	|
 | Rennes || Disponible - Ajouter lien |
 | Rouen	|| Demande d'ajout effectuée |
