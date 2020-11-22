@@ -15,14 +15,14 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | le Grand Paris |
 | Lille || Disponible - Ajouter lien|
 | Lyon || Disponible - Ajouter lien |
-| Metz	| Demande d'ajout effectuée |
+| Metz	|| Demande d'ajout effectuée |
 | Montpellier || Disponible - Ajouter lien |
 | Nancy || Disponible - Ajouter lien |
 | Nantes || Disponible - Ajouter lien |
 | Métropole Nice Côte d’Azur| Demande d'ajout effectuée|
 | Orléans || Disponible - Ajouter lien	|
 | Rennes || Disponible - Ajouter lien |
-| Rouen	| Demande d'ajout effectuée |
+| Rouen	|| Demande d'ajout effectuée |
 | Saint-Etienne Métropole | https://madada.fr/body/metropole_saint_etienne |
 | Strasbourg || Disponible - Ajouter lien |
 | Toulon || Disponible - Ajouter lien |
