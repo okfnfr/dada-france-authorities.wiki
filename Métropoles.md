@@ -9,7 +9,7 @@ Compétences : https://fr.wikipedia.org/wiki/M%C3%A9tropole_(intercommunalit%C3%
 | Aix-Marseille || Disponible - Ajouter lien |
 | Bordeaux || Disponible - Ajouter lien|
 | Brest || Disponible - Ajouter lien|
-| Clermon Auvergne Métropole || **Demande d'ajout effectuée**|
+| Clermont Auvergne Métropole || **Demande d'ajout effectuée**|
 | Dijon || Disponible - Ajouter lien|
 | Grenoble || Disponible - Ajouter lien|
 | le Grand Paris |||
